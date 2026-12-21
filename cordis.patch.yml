@@ -1,0 +1,3 @@
+- insert:
+    - id: calendar-planner
+      name: '@local/calendar-planner'

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Calendar planner",
+    "description": "Break projects into actionable steps and map them onto a month calendar and daily to-dos. Open Calendar planner in the left navigation, create a project, add steps with time estimates, then choose Auto-schedule to lay unscheduled steps onto workdays in order. You can also add a to-do to a specific day, check it off, or reschedule it from Calendar. The assistant reads and writes the same data through the calendar_planner tool, so you can ask it to break down and schedule a project for you. Data stays in local DSH plugin storage; this is the plugin's own calendar, not a sync to your system calendar. Disabling the plugin removes its entry points but keeps the stored data."
+  }
+}

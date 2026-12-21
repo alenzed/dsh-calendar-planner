@@ -1,0 +1,52 @@
+{
+  "name": "@local/calendar-planner",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Break projects into concrete steps and map them onto a calendar of daily to-dos, with an agent tool sharing the same data.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alenzed/dsh-calendar-planner.git"
+  },
+  "homepage": "https://github.com/alenzed/dsh-calendar-planner#readme",
+  "bugs": {
+    "url": "https://github.com/alenzed/dsh-calendar-planner/issues"
+  },
+  "type": "module",
+  "scripts": {
+    "test": "node test/host.test.mjs && node test/client.test.mjs"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "icon.svg",
+    "screenshots",
+    "test"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": false,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-slots",
+        "@deepseek-ai/dsh-client-locale"
+      ]
+    }
+  }
+}
