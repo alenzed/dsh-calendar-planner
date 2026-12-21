@@ -2,7 +2,7 @@
   "name": "@local/calendar-planner",
   "version": "1.0.0",
   "private": true,
-  "license": "SEE LICENSE IN LICENSE",
+  "license": "MIT",
   "description": "Break projects into concrete steps and map them onto a calendar of daily to-dos, with an agent tool sharing the same data.",
   "repository": {
     "type": "git",
