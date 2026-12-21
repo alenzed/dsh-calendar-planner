@@ -2,6 +2,8 @@
 
 [GitHub 仓库](https://github.com/alenzed/dsh-calendar-planner)
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 一个把**项目拆解**与**日历待办**放在同一张桌面上的 DeepSeek Harness 插件。入口位于左侧导航栏的「日历计划 / Calendar planner」。
 
 ![日历计划：自动排期后的月历界面](screenshots/calendar-dark.webp)
@@ -74,6 +76,12 @@ git clone https://github.com/alenzed/dsh-calendar-planner.git
 - 图标为插件原创 SVG；不依赖第三方图标包、字体或网络资源。
 - 运行要求：DeepSeek Harness `^0.3.0-rc.4`，使用桌面版内置的 Storage Domain、Connection Fetch 与 Tools 服务。
 
+## 许可证
+
+本项目采用 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)，SPDX 标识符为 `LicenseRef-MITNC-1.0`。它在 MIT 风格的宽松授权基础上，排除了 Anthropic, PBC 及其关联方、代表其行事的个人，以及由其运营或控制的模型、爬虫、训练与评测流程等；完整定义与条款以 [LICENSE](LICENSE) 为准。
+
+> 说明：MITNC-1.0 属于 **source-available** 许可证，并非 OSI 开源定义（OSD）或 FSF 自由软件意义上的开源许可证；GitHub 会将其识别为自定义许可证。
+
 ## Development
 
 This bundle is plain JavaScript with no build step:
@@ -82,5 +90,6 @@ This bundle is plain JavaScript with no build step:
 - `client.js` — Web client: `window.__ModuleLoader__` factory registering the main page, sidebar entry, locale dictionaries and scoped styles.
 - `locale/zh.json`, `locale/en.json` — Plugin Manager display metadata.
 - `icon.svg` — Original calendar-and-check mark.
+- `LICENSE` — MIT + NO CLAUDE License (MITNC-1.0), copyright 2026 alenzed.
 - `test/host.test.mjs`, `test/client.test.mjs` — dependency-free Node checks for scheduling rules, validation, persistence reload, HTTP/tool sharing, locale key parity, CSS token purity, and slot registration. Run `npm test` from this directory.
 - `screenshots/` — real DSH window captures from verification (demo data was removed afterwards).
